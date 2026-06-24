@@ -1,0 +1,17 @@
+node_modules/
+
+.env
+
+.env.local
+
+dist/
+
+build/
+
+tmp/
+
+coverage/
+
+.DS_Store
+
+*.log
